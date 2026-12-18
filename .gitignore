@@ -1,0 +1,9 @@
+data/
+models/
+__pycache__/
+*.py[cod]
+*.crc
+.DS_Store
+derby.log
+metastore_db/
+spark-warehouse/

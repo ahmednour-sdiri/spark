@@ -1,0 +1,7 @@
+services:
+  spark:
+    image: apache/spark:3.5.3
+    container_name: spark-shell-env
+    command: tail -f /dev/null
+    volumes:
+      - ./:/opt/app
